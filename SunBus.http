@@ -1,0 +1,6 @@
+@SunBus_HostAddress = http://localhost:5211
+
+GET {{SunBus_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
